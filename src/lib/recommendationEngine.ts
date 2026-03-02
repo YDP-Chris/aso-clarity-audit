@@ -80,15 +80,15 @@ export function calculateOverallScore(nameScore: number, screenshotScore: number
 }
 
 export function getScoreColor(score: number): string {
-  if (score >= 80) return 'text-emerald-600';
-  if (score >= 60) return 'text-yellow-600';
+  if (score >= 80) return 'text-primary-700';
+  if (score >= 60) return 'text-accent';
   if (score >= 40) return 'text-orange-600';
   return 'text-red-600';
 }
 
 export function getScoreBgColor(score: number): string {
-  if (score >= 80) return 'bg-emerald-50 border-emerald-200';
-  if (score >= 60) return 'bg-yellow-50 border-yellow-200';
+  if (score >= 80) return 'bg-primary-50 border-primary-200';
+  if (score >= 60) return 'bg-accent-light border-orange-200';
   if (score >= 40) return 'bg-orange-50 border-orange-200';
   return 'bg-red-50 border-red-200';
 }
